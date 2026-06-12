@@ -4,3 +4,8 @@ theme:
   name: material
   features:
     - navigation.tabs # 開啟上方導覽列
+    # 加入這段來管理你的分類與文章
+nav:
+  - 首頁: index.md
+  - 資安探討:
+    - ChatGPT地端遮蔽策略: 資安探討/chatgpt-masking.md
