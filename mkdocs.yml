@@ -1,0 +1,6 @@
+site_name: AI Governance Risk、Log and Token Management
+site_author: AIGOYA
+theme:
+  name: material
+  features:
+    - navigation.tabs # 開啟上方導覽列
